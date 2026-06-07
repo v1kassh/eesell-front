@@ -1,0 +1,12 @@
+# For React Vite with React Router
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  RewriteRule ^index\.html$ - [L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . /index.html [L]
+</IfModule>
+
+# For Node.js API (assuming it's on a subdomain or subfolder via proxy)
+# RewriteRule ^api/(.*)$ http://localhost:5000/api/$1 [P,L]
