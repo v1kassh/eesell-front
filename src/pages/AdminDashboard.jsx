@@ -266,7 +266,7 @@ const AdminDashboard = () => {
                         </h3>
                         <div style={{ height: '300px' }}>
                             {analytics.dailyStats && analytics.dailyStats.length > 0 ? (
-                                <ResponsiveContainer width="100%" height="100%">
+                                <ResponsiveContainer width="100%" height="100%" minWidth={0}>
                                     <LineChart data={analytics.dailyStats}>
                                         <CartesianGrid strokeDasharray="3 3" vertical={false} />
                                         <XAxis dataKey="date" />
@@ -289,7 +289,7 @@ const AdminDashboard = () => {
                         </h3>
                         <div style={{ height: '300px' }}>
                             {analytics.dailyStats && analytics.dailyStats.length > 0 ? (
-                                <ResponsiveContainer width="100%" height="100%">
+                                <ResponsiveContainer width="100%" height="100%" minWidth={0}>
                                     <LineChart data={analytics.dailyStats}>
                                         <CartesianGrid strokeDasharray="3 3" vertical={false} />
                                         <XAxis dataKey="date" />
